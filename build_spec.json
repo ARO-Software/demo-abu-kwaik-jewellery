@@ -1,0 +1,24 @@
+{
+  "id": "J9",
+  "name": "Abu Kwaik Jewellery",
+  "slug": "abu-kwaik-jewellery",
+  "arabic_name": "مجوهرات أبو كويك",
+  "established": "",
+  "phone": "+962797178280",
+  "whatsapp": "962797178280",
+  "category": "jewelry store",
+  "address": "Swefieh, Gold Souq, Amman",
+  "scout_notes": "مجوهرات أبو كويك; FB 17.2K; no own site",
+  "facebook_url": "https://facebook.com/abukwaikjewelry",
+  "instagram_url": "https://instagram.com/abukwaikjewellery_",
+  "maps_url": "https://www.google.com/maps/place/Abu+kwaik+jewellery/@31.9571958,35.8678834,17z/data=!4m2!3m1!1s0x151ca17576a769f9:0xd9e9b4642a9d0dbb",
+  "lat": "31.9571958",
+  "lng": "35.8678834",
+  "map_embed": "https://maps.google.com/maps?q=31.9571958,35.8678834&z=17&hl=ar&output=embed",
+  "photos": [
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHudjb_PO6xVYDa3e04YZz36uOm6yIo5E85JXPEemqhBmD3cUtIe8Zv_HCsb3pKxfgN8GBgp0FNlHDKaWcks-8YezfWnm4CuwNuq9ao3eJ9rvogrWG687-8FyGWdUr14No3BioUVA=w1280-h960-k-no",
+    "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGy9N8wPtlJNoDv18RsMG-hIdxDIN31i0cdUrZmjzOCOCt8gBjIdGnuNHE70ZE5n-W1N3fH7xR5OXz2775qq8epVxi3Yt65nUulJB9Wdkbgh-goVLPNh5I9JLBIBNcIDTu9H0-1=w1280-h960-k-no"
+  ],
+  "repo": "demo-abu-kwaik-jewellery",
+  "demo_url": "https://aro-software.github.io/demo-abu-kwaik-jewellery/"
+}
